@@ -1,0 +1,175 @@
+{
+ "slug": "eel-grid",
+ "nome": "Eel.grid",
+ "num": 43,
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Spark",
+   "nome_pt": "Faísca",
+   "ato": 1,
+   "missao": {
+    "pt": "Descobrir o aparelho que mais pesa na casa da Dona Ciça.",
+    "en": "Find the appliance that weighs most in Dona Ciça's home."
+   },
+   "sabe": {
+    "pt": "Separar **potência** de **energia**, ler a etiqueta de um aparelho e estimar o consumo dele no mês.",
+    "en": "Tell **power** from **energy**, read an appliance label and estimate its monthly use."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Bill",
+   "nome_pt": "Conta",
+   "ato": 1,
+   "missao": {
+    "pt": "Explicar por que a conta subiu se o consumo ficou igual.",
+    "en": "Explain why the bill went up when use stayed the same."
+   },
+   "sabe": {
+    "pt": "Ler as **parcelas da conta** e achar a causa de um aumento na própria conta.",
+    "en": "Read the **parts of the bill** and find the cause of an increase in the bill itself."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Shield",
+   "nome_pt": "Escudo",
+   "ato": 1,
+   "missao": {
+    "pt": "Dizer qual proteção atua em cada acidente simulado.",
+    "en": "Say which protection acts in each simulated accident."
+   },
+   "sabe": {
+    "pt": "Explicar para que servem **disjuntor, DR, DPS e aterramento**, e por que trocar o disjuntor por um maior é grave.",
+    "en": "Explain what a **breaker, RCD, surge protector and earthing** are for, and why fitting a larger breaker is serious."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Circuit",
+   "nome_pt": "Circuito",
+   "ato": 1,
+   "missao": {
+    "pt": "Distribuir chuveiro, forno e ar sem desarmar tudo.",
+    "en": "Spread shower, oven and air conditioner without tripping everything."
+   },
+   "sabe": {
+    "pt": "Somar correntes por **circuito**, separar cargas pesadas e saber onde começa o trabalho do profissional.",
+    "en": "Add up currents per **circuit**, separate heavy loads and know where the professional's work begins."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Sun",
+   "nome_pt": "Sol",
+   "ato": 2,
+   "missao": {
+    "pt": "Estimar a geração do telhado da escola em mês bom e em mês ruim.",
+    "en": "Estimate the school roof's output in a good month and a poor one."
+   },
+   "sabe": {
+    "pt": "Calcular a geração de um sistema solar e responder com uma **faixa**, com premissas declaradas.",
+    "en": "Work out a solar system's output and answer with a **range**, with stated assumptions."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Exchange",
+   "nome_pt": "Troca",
+   "ato": 2,
+   "missao": {
+    "pt": "Comparar duas casas com o mesmo painel e hábitos diferentes.",
+    "en": "Compare two homes with the same panels and different habits."
+   },
+   "sabe": {
+    "pt": "Separar energia **usada na hora, injetada e compensada**, e citar a regra brasileira com a data.",
+    "en": "Tell energy **used right away, injected and offset** apart, and cite the Brazilian rule with its date."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Reservoir",
+   "nome_pt": "Reservatório",
+   "ato": 2,
+   "missao": {
+    "pt": "Manter a geladeira de vacinas do posto ligada durante a noite.",
+    "en": "Keep the clinic's vaccine fridge running all night."
+   },
+   "sabe": {
+    "pt": "Dimensionar **capacidade e potência** de uma bateria separadamente, com margem e cuidado com a vida útil.",
+    "en": "Size a battery's **capacity and power** separately, with margin and care for its lifetime."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Balance",
+   "nome_pt": "Equilíbrio",
+   "ato": 3,
+   "missao": {
+    "pt": "Segurar o móbile da vila quando uma nuvem cobre os painéis.",
+    "en": "Hold the village mobile steady when a cloud covers the panels."
+   },
+   "sabe": {
+    "pt": "Explicar por que geração e consumo se equilibram a cada instante e citar **duas formas de resposta**.",
+    "en": "Explain why generation and use balance at every instant and name **two ways to respond**."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Rush",
+   "nome_pt": "Pico",
+   "ato": 3,
+   "missao": {
+    "pt": "Baixar o pico das 19 h sem desligar o essencial.",
+    "en": "Lower the 7 pm peak without turning off essentials."
+   },
+   "sabe": {
+    "pt": "Ler uma **curva de carga**, deslocar consumo e descrever o efeito sobre as pessoas.",
+    "en": "Read a **load curve**, shift use and describe the effect on people."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Forecast",
+   "nome_pt": "Previsão",
+   "ato": 3,
+   "missao": {
+    "pt": "Programar a bateria a partir da previsão do dia seguinte.",
+    "en": "Program the battery from the next day's forecast."
+   },
+   "sabe": {
+    "pt": "Comparar uma previsão com um **palpite ingênuo** e testar uma regra num dia fora do comum.",
+    "en": "Compare a forecast with a **naive guess** and test a rule on an unusual day."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Island",
+   "nome_pt": "Ilha",
+   "ato": 4,
+   "missao": {
+    "pt": "Atravessar uma noite com a linha principal caída.",
+    "en": "Get through a night with the main line down."
+   },
+   "sabe": {
+    "pt": "Definir **prioridades**, explicar o risco de energizar a rede em reparo e cuidar dos dados do medidor.",
+    "en": "Set **priorities**, explain the risk of energising a grid under repair and look after meter data."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Village",
+   "nome_pt": "Vila",
+   "ato": 4,
+   "missao": {
+    "pt": "Montar o plano de energia e defendê-lo diante dos moradores.",
+    "en": "Build the energy plan and defend it before the residents."
+   },
+   "sabe": {
+    "pt": "Entregar um plano com **números, limites, custo, risco** e a alternativa rejeitada.",
+    "en": "Deliver a plan with **numbers, limits, cost, risk** and the rejected alternative."
+   }
+  }
+ ]
+}
