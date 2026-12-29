@@ -18,6 +18,18 @@ p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|ERR
 // início
 await p.goto(BASE);
 await p.locator('.entrada h1').waitFor();
+// o Eel da abertura: nenhum quadro da animação pode encostar na borda da tira (a cauda sairia cortada)
+const cortados = await p.evaluate(async () => {
+  const ruins = [];
+  for (const n of ['normal', 'feliz']) {
+    const im = new Image(); im.src = `img/eel-${n}-tira.webp`; await im.decode();
+    const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d'); x.drawImage(im, 0, 0);
+    const d = x.getImageData(0, 0, c.width, c.height).data, alt = c.height / 10, a = (i, j) => d[(j * c.width + i) * 4 + 3];
+    for (let k = 0; k < 10; k++) { let m = 0; for (let j = k * alt; j < (k + 1) * alt; j++) m = Math.max(m, a(0, j), a(c.width - 1, j)); for (let i = 0; i < c.width; i++) m = Math.max(m, a(i, k * alt), a(i, (k + 1) * alt - 1)); if (m > 20) ruins.push(`${n} ${k}`); }
+  }
+  return ruins;
+});
+ok(!cortados.length, `o Eel aparece inteiro em todos os quadros: ${cortados}`);
 ok(await p.locator('.mapa .peca').count() === 12, 'o móbile tem os 12 mundos');
 ok(await p.locator('.mapa .peca.fechado').count() === 11, 'só o primeiro mundo aberto no começo');
 ok(await p.locator('.final:not(.aberta)').count() === 1, 'projeto final fechado no começo');

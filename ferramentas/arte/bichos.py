@@ -15,14 +15,19 @@ circ = lambda x, y, r: f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}"/>'
 
 # outras poses do corpo: direção (graus) ao longo do corpo, da cabeça à cauda
 POSE = {"salto": lambda t: -66+150*t+10*np.sin(2*np.pi*t), "firme": lambda t: 8-46*np.sin(2*np.pi*(.92*t+.06))*np.clip(t*4, 0, 1), "caido": lambda t: 58*np.sin(2*np.pi*(1.55*t+.03))*np.clip(t*4, 0, 1)+12}
+IA, IB = 22, 179   # onde os fios do móbile prendem o dorso (de 0 a 239, da cabeça à cauda)
 def eel(o, fase=0.0, humor="normal", olho=True, z=9, pose=None, y0=92):
     """Corpo em 13 chapas articuladas sobre uma linha que ondula; a cabeça fica à esquerda. Caixa: 0..760 x 0..430"""
     N = 240; t = np.linspace(0, 1, N); am = 6 + 30*t
     # linha do corpo: S largo, como quem faz a curva no rio
     # a direção do corpo muda devagar (curva de rio); integrar a direção dá um S sem quina
-    th = np.radians(10 + 52*np.sin(2*np.pi*(1.08*t+.02))*np.clip(t*3.2, 0, 1) + (4+13*t)*np.sin(2*np.pi*1.25*t - fase)); passo = 745/N
-    if pose: th = np.radians(POSE[pose](t))
-    X = 118 + np.cumsum(np.cos(th))*passo; Y = np.cumsum(np.sin(th))*passo; Y += y0 - Y[12]
+    s2 = 2*np.pi*1.25*t; base = 10 + 52*np.sin(2*np.pi*(1.08*t+.02))*np.clip(t*3.2, 0, 1) + (4+13*t)*np.sin(s2)
+    # o corpo respira pouco entre os dois fios; quem nada de verdade é a cauda, que fica livre depois do segundo
+    livre = np.clip((t-t[IB])/.12, 0, 1); onda = (2.6 + 13*livre*livre*(3-2*livre))*(np.sin(s2 - fase) - np.sin(s2)); passo = 745/N
+    def linha(th): X = 118 + np.cumsum(np.cos(np.radians(th)))*passo; Y = np.cumsum(np.sin(np.radians(th)))*passo; return X, Y + y0 - Y[12]
+    X, Y = linha(POSE[pose](t) if pose else base + onda)
+    if not pose and fase:   # os dois pontos presos nos fios (IA e IB) ficam parados em todos os quadros
+        X0, Y0 = linha(base); z0, z1 = X+1j*Y, X0+1j*Y0; m = (z1[IB]-z1[IA])/(z0[IB]-z0[IA]); q = (z0-z0[IA])*m + z1[IA]; X, Y = q.real, q.imag
     dx, dy = np.gradient(X), np.gradient(Y); L = np.hypot(dx, dy); nx, ny = dy/L, -dx/L          # normal aponta para o dorso
     w = 38*(1-.22*t)*np.sqrt(np.clip(1-((t-.50)/.505).clip(0)**2.2, 0, 1)) + 1.5; vent = w*1.0
     P = lambda i, k: (X[i]+nx[i]*k, Y[i]+ny[i]*k)
@@ -63,6 +68,8 @@ def eel(o, fase=0.0, humor="normal", olho=True, z=9, pose=None, y0=92):
         k = 6 if humor == "feliz" else -4; o.haste(f"M{ex-7} {ey+k*.35:.1f}Q{ex} {ey-k*1.2:.1f} {ex+7} {ey+k*.35:.1f}", 3, "preto", 1)
     else:
         o.placa(circ(ex-1.5, ey+.5+(1.5 if humor == "preocupa" else 0), 6.4), "preto", z=1, gasto=0, curva=50, esp=.4); o.placa(circ(ex-4, ey-2.5, 2), "branco", z=.3, gasto=0, esp=0, sombra=0)
+    if not pose:
+        for i in (IA, IB): o.rebite(*P(i, w[i]*.74), 4.6)
     if humor == "preocupa": a, b = H([(-59, -25), (-36, -33)]); o.haste(f"M{a[0]:.1f} {a[1]:.1f}L{b[0]:.1f} {b[1]:.1f}", 3.4, "preto", 1.5)
     return (X, Y)
 
