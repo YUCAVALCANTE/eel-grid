@@ -2,7 +2,7 @@
 
 # Eel.grid
 
-**Perceba. Guarde. Compartilhe.** · *Sense. Store. Share.*
+**Perceba. Guarde. Compartilhe.** · *Sense it. Store it. Share it.*
 
 Jogo gratuito para aprender **energia elétrica, solar, baterias e microrredes** com Eel, um poraquê (*Electrophorus voltai*) da vila inventada de Igapó Claro. Faz parte da [Code Fauna](https://yucavalcante.com/code-fauna/).
 
