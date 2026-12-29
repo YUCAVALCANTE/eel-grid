@@ -14,7 +14,7 @@ Jogo gratuito para aprender **energia elétrica, solar, baterias e microrredes**
 - **Dez bancadas em que a conta vira um móbile**: casa, conta, proteção, quadro, telhado, dia, bateria, equilíbrio, previsão e plano. O que pesa mais pende mais.
 - **Oficina livre**: a casa de quem joga, uma vila sem metas e uma escultura. Tudo fica no aparelho.
 - **Segurança primeiro**: nenhuma missão pede para abrir quadro, tomada ou aparelho. Decisão perigosa interrompe a simulação e mostra o risco.
-- Português e inglês, celular e computador, teclado e leitor de tela, sem instalar nada. Certificado gratuito de 18 horas.
+- Português e inglês, celular e computador, teclado e leitor de tela, sem instalar nada. Certificado gratuito de 16 horas.
 
 > O jogo não ensina a executar instalação elétrica, não substitui profissional habilitado e não promete economia. Tarifas e regras têm fonte e data de conferência em `js/jogo/parametros.js`. O conteúdo ainda não foi revisado por engenheiro eletricista.
 

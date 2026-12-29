@@ -8,7 +8,7 @@ C = json.loads((RAIZ / "conteudo/jogo.json").read_text(encoding="utf-8"))
 S = json.loads((RAIZ / "conteudo/site.json").read_text(encoding="utf-8"))["mundos"]
 V = 1  # versão do CSS: suba ao mudar css/
 URL = "https://yucavalcante.com/eel-grid/"
-HORAS = 18
+HORAS = 16
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://*.goatcounter.com; font-src 'self'; "
        "connect-src 'self' https://mssudkzjvzbbdnlwnxso.supabase.co https://*.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'")
 e = lambda s: html.escape(str(s), quote=False)
