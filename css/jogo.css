@@ -107,3 +107,10 @@ dialog { border: 0; border-radius: 7px; background: var(--chapa); color: var(--t
 .sem-movimento .oi { display: none; }
 .foco.acena .no-palco { animation: acena 1.2s ease-in-out 2; transform-origin: 50% 100%; }
 @keyframes acena { 0%, 100% { rotate: none; } 30% { rotate: -5deg; } 70% { rotate: 4deg; } }
+
+/* a Eel vai de um mundo para o outro no mapa; clicar no bicho faz ele falar */
+.eel-vivo { cursor: pointer; }
+.peca:has(> .marco-anda) { z-index: 3; }
+.marco-anda { position: absolute; z-index: 3; right: -20%; top: 22%; width: 48%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
+@media (max-width: 720px) { .marco-anda { right: auto; left: 22%; top: auto; bottom: -4%; width: 30%; } }
+@media (max-width: 720px) { .peca:nth-child(even) .marco-anda { left: auto; right: 22%; } }
