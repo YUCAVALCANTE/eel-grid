@@ -64,7 +64,7 @@ const T = {
     erroCarregar: 'O jogo não terminou de baixar. Pode ter sido a internet.', semArmazenamento: 'Este navegador não deixa guardar o progresso. Dá para jogar, mas ele some ao fechar.',
     oficina: 'Oficina livre', oficinaTx: 'Sua casa, sua vila e sua escultura', regras: 'Regras e fontes', poraque: 'O poraquê de verdade', quemEel: 'Eel', quemCica: 'Dona Ciça', quemTuim: 'Tuim', quemJacana: 'Mestra Jaçanã',
     avisoSeguranca: 'não abra quadro, tomada nem aparelho para conferir. Instalação de verdade é trabalho de eletricista habilitado.',
-    nivelNome1: 'Curioso da tomada', nivelNome2: 'Leitor de conta', nivelNome3: 'Medidor atento', nivelNome4: 'Guardião do quadro', nivelNome5: 'Coletor de sol', nivelNome6: 'Operador da rede', nivelNome7: 'Luz da vila',
+    nivelNome1: 'Curioso da tomada', nivelNome2: 'Leitor de conta', nivelNome3: 'Medidor atento', nivelNome4: 'Guardião do quadro', nivelNome5: 'Coletor de sol', nivelNome6: 'Operador da rede', nivelNome7: 'Luz da vila', nivelNome8: 'Engenheiro do móbile', nivelNome9: 'Guardião da rede', nivelNome10: 'Lenda de Igapó Claro',
   },
   en: {
     tentarDeNovo: 'Try again',
@@ -95,7 +95,7 @@ const T = {
     erroCarregar: 'The game didn\'t finish downloading. It may have been the connection.', semArmazenamento: 'This browser won\'t let us save progress. You can play, but it is lost when you close it.',
     oficina: 'Open workshop', oficinaTx: 'Your home, your village and your sculpture', regras: 'Rules and sources', poraque: 'The real electric eel', quemEel: 'Eel', quemCica: 'Dona Ciça', quemTuim: 'Tuim', quemJacana: 'Mestra Jaçanã',
     avisoSeguranca: 'do not open a panel, socket or appliance to check. Real installations are work for a qualified electrician.',
-    nivelNome1: 'Socket watcher', nivelNome2: 'Bill reader', nivelNome3: 'Careful meter', nivelNome4: 'Panel keeper', nivelNome5: 'Sun gatherer', nivelNome6: 'Grid operator', nivelNome7: 'Light of the village',
+    nivelNome1: 'Socket watcher', nivelNome2: 'Bill reader', nivelNome3: 'Careful meter', nivelNome4: 'Panel keeper', nivelNome5: 'Sun gatherer', nivelNome6: 'Grid operator', nivelNome7: 'Light of the village', nivelNome8: 'Mobile engineer', nivelNome9: 'Keeper of the grid', nivelNome10: 'Legend of Igapó Claro',
   },
 };
 
