@@ -114,3 +114,11 @@ dialog { border: 0; border-radius: 7px; background: var(--chapa); color: var(--t
 .marco-anda { position: absolute; z-index: 3; right: -20%; top: 22%; width: 48%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
 @media (max-width: 720px) { .marco-anda { right: auto; left: 22%; top: auto; bottom: -4%; width: 30%; } }
 @media (max-width: 720px) { .peca:nth-child(even) .marco-anda { left: auto; right: 22%; } }
+
+/* conquista nova: a peça de metal encaixa com um estalo e a luz falha uma vez antes de firmar; uma vez só */
+.novas li > :first-child { animation: metal-liga 0.95s ease-out 0.35s both; }
+.novas li:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.novas li:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes metal-liga { 0% { opacity: 0; transform: translateX(34px); } 35% { opacity: 1; transform: translateX(-3px); } 45% { opacity: 1; transform: none; } 52% { opacity: .25; } 60% { opacity: 1; } 68% { opacity: .45; } 78%, 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .novas li > :first-child { animation: none; } }
+.sem-movimento .novas li > :first-child { animation: none; }
